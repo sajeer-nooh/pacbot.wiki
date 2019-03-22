@@ -22,7 +22,7 @@ Follow the below steps to create the instance
  * Copy the connect command and type that from the Putty or any ssh client and provide the key path correctly
  * Once you connect to installer machine you can download and install PacBot
 
-# How to install PacBot stach from installer machine?
+# How to install PacBot stack from installer machine?
  * Go to /opt directory and clone the repository https://github.com/tmobile/pacbot (**git clone https://github.com/tmobile/pacbot**)
  * After cloning, go to **/opt/pacbot/installer**
  * Run **source provision.sh **command. This will install all the packages required for installation
