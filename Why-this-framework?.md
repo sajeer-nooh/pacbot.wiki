@@ -1,4 +1,4 @@
-This is a python framework which uses terraform as underlying orchestration tool. It is created as a wrapper over terraform with more functionalities and easiness for developers to easily configure, manage and provision cloud resources.
+This python framework uses terraform as underlying orchestration tool. It is created as a wrapper over terraform with more functionalities and easiness for developers to easily configure, manage and provision cloud resources.
 
 ### Why we created this framework?
 The main aim of this framework to provide features which cannot be done using Terraform alone. Some of them are listed below
