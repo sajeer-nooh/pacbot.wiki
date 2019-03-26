@@ -2,7 +2,7 @@ This python framework uses terraform as underlying orchestration tool. It is cre
 
 ### Why we created this framework?
 The main aim of this framework to provide features which cannot be done using Terraform alone. Some of them are listed below
-1. There is no provision in Terraform to do validations on the resources before it get executed
+1. There is no provision in Terraform to do validations on the resources before installation/destruction of resources
 2. There is no provision in Terraform to do permission check before it get executed
 3. Tools dependency check cannot be done but can be seen only if error occurs
 4. Terraform console output is not having better user experience
