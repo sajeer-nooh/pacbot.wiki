@@ -1,4 +1,4 @@
-## How to Setup SSL for PacBot?
+## Setup SSL for PacBot
 You can secure PacBot by enabling SSL. To enable this you have to follow the below steps
 
 Configure the below variables in local.py
